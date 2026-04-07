@@ -1,0 +1,30 @@
+body {padding: 0px 100px; background-color: #E5EDF1;}
+h1{text-align: center; color: whitesmoke; line-height: 170%;
+   margin-bottom: 0; margin-top: 0;background-color: #00ABE4;}
+nav{justify-content: center; line-height: 220%; background-color: #aad2ff;
+     color: whitesmoke; margin-top: 0; margin-bottom: 0%;  display: flex; gap: 30px; font-size: large;}
+nav a{color: whitesmoke;}
+p{font-size: larger;}
+.body{background-color: azure;}
+h2{text-align: center; margin-bottom: 0px; border-bottom: 8px solid #00ABE4; border-width: 10px; font-size: x-large;}
+.container{display:flex; column-gap: 20px; justify-content: center;}
+.box{height: 200px; width: 500px; margin-right: 20px; text-align: justify;}
+.home_img{display: block; margin-left: auto; margin-right: auto; margin-top: 0px; margin-bottom: 5px;}
+.container_2{display:flex; margin-top: 0px;}
+.info_box{height: 500px; width: 700px;}
+.photo_box{height: 500px; width: 700px; background-color: #1d4e89; justify-content: end; }
+.profile{background-size:cover; width: 700px; height: 500px;}
+.logo_img{ width: 100px; height: auto; }
+.welcome{font-size:45px; text-align: center; margin-top: 1%;}
+.about_p{text-align:start; padding: 0px 20px; font-size: large; line-height: 1.5;}
+h3{font-size: x-large; text-transform: uppercase; font-family:Verdana, Geneva, Tahoma, sans-serif;
+   text-decoration: underline; text-decoration-color: #00ABE4; margin-right: 5px; padding: 0px 25px;}
+footer{text-align: center; line-height: 200%; background-color: #00ABE4; color: whitesmoke;
+       font-size: medium; font-style: italic;}
+address{background-color: #00ABE4; padding: 10px 20px; border-bottom: 8px solid #00ABE4; border-width: 45px;}
+.contact{border: none; margin-bottom: 25px; font-size: xx-large;}
+#outer{text-align: center; }
+#inner{display: inline-block;}
+address a{color: whitesmoke;}
+address p{color:whitesmoke;}
+  
